@@ -1,8 +1,8 @@
-Welcome to the NPC-Website wiki!
+Welcome to the ProgramNU-Website wiki!
 
 Here, let us record any updates to the website.
 
-Changelog****
+**Changelog**
 
 Version 0.1 (ALPHA)
 Friday, April 17
