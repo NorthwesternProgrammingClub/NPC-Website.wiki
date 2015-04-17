@@ -1,1 +1,1 @@
-Welcome to the NPC-Website wiki!
+Welcome to the ProgramNU-Website wiki!
